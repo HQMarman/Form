@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="#FFE6F6"> 
+    <form action="get" >
+        <table align="center">
+            <tr>
+                <td>
+                    <fieldset bgcolor="#FFE4E1" style="background-color: #FFE4E1; width: 450px;">
+                        <legend align="center"><strong>Student Registration Form</strong></legend>
+                        
+                        <table cellpadding="5">
+                            <tr>
+                                <td>Roll no :</td>
+                                <td><input type="text" name="roll_no" size="30" maxlength="7" required></td>
+                            </tr>
+
+                            <tr>
+                                <td>Student name :</td>
+                                <td>
+                                    <input type="text" name="fname" placeholder="First Name" size="10" required> - 
+                                    <input type="text" name="lname" placeholder="Last Name" size="10" required>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Father's name :</td>
+                                <td><input type="text" name="father_name" size="30" required></td>
+                            </tr>
+
+                            <tr>
+                                <td>Date of birth :</td>
+                                <td>
+                                    <input type="text" name="day" size="2" maxlength="2" required> - 
+                                    <input type="text" name="month" size="2" maxlength="2" required> - 
+                                    <input type="text" name="year" size="4" maxlength="4" required>
+                                    
+                                    <i>(DD-MM-YYYY)</i>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Mobile no :</td>
+                                <td>
+                                    <input type="text" name="code" value="+91" size="3" required> - 
+                                    <input type="text" name="mobile" size="20" maxlength="10" required>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Email id :</td>
+                                <td><input type="email" name="email" size="30" required></td>
+                            </tr>
+
+                            <tr>
+                                <td>Password :</td>
+                                <td><input type="password" name="pass" size="30" maxlengrh="10" required></td>
+                            </tr>
+
+                            <tr>
+                                <td>Gender :</td>
+                                <td>
+                                    <input type="radio" name="gender" value="male" checked> Male 
+                                    <input type="radio" name="gender" value="female" > Female
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Department :</td>
+                                <td>
+                                    <input type="checkbox" name="dept"> CSE
+                                    <input type="checkbox" name="dept" checked> IT
+                                    <input type="checkbox" name="dept"> ECE
+                                    <input type="checkbox" name="dept"> Civil
+                                    <input type="checkbox" name="dept"> Mech
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Course :</td>
+                                <td>
+                                    <select name="course">
+                                        <option>--- All Courses ---</option>
+                                        <option selected>B.Tech</option>
+                                        <option>BCA</option>
+                                        <option>B.Sc</option>
+                                    </select>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Student photo :</td>
+                                <td><input type="file" name="photo" required></td>
+                            </tr>
+
+                            <tr>
+                                <td>City :</td>
+                                <td><input type="text" name="city" size="30" required></td>
+                            </tr>
+
+                            <tr>
+                                <td>Address :</td>
+                                <td>
+                                    <textarea name="address" rows="4" cols="30" required></textarea>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td colspan="2" align="center">
+                                    <br>
+                                    <button type="submit"><img src="1.jpg" alt="" width="100px"</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
